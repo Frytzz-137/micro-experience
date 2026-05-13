@@ -1,0 +1,17 @@
+[2026-04-01 02:32:57] [ACTIVITY] [::1] User#3 - Registrasi baru sebagai seeker | URI: /micro-experience/auth/doRegister
+[2026-04-01 02:33:15] [ACTIVITY] [::1] User#3 - Login berhasil | URI: /micro-experience/auth/doLogin
+[2026-04-01 02:34:03] [ACTIVITY] [::1] User#3 - Logout | URI: /micro-experience/auth/logout
+[2026-04-01 02:35:02] [ACTIVITY] [::1] User#4 - Registrasi baru sebagai company | URI: /micro-experience/auth/doRegister
+[2026-04-01 02:35:14] [ACTIVITY] [::1] User#4 - Login berhasil | URI: /micro-experience/auth/doLogin
+[2026-04-01 02:39:23] [ACTIVITY] [::1] User#4 - Membuat proyek baru ID#1 | URI: /micro-experience/project/store
+[2026-04-01 02:40:25] [ACTIVITY] [::1] User#4 - Logout | URI: /micro-experience/auth/logout
+[2026-04-01 02:40:33] [ACTIVITY] [::1] User#3 - Login berhasil | URI: /micro-experience/auth/doLogin
+[2026-04-01 02:42:40] [ACTIVITY] [::1] User#3 - Melamar proyek ID#1 | URI: /micro-experience/project/apply/1
+[2026-04-01 02:42:58] [ACTIVITY] [::1] User#3 - Logout | URI: /micro-experience/auth/logout
+[2026-04-01 02:43:07] [ACTIVITY] [::1] User#4 - Login berhasil | URI: /micro-experience/auth/doLogin
+[2026-04-01 02:44:03] [ACTIVITY] [::1] User#4 - Menerima lamaran ID#1 | URI: /micro-experience/company/accept/1
+[2026-04-01 02:44:29] [ACTIVITY] [::1] User#4 - Logout | URI: /micro-experience/auth/logout
+[2026-04-01 02:44:37] [ACTIVITY] [::1] User#3 - Login berhasil | URI: /micro-experience/auth/doLogin
+[2026-04-18 04:19:38] [ACTIVITY] [::1] User#5 - Registrasi baru sebagai seeker | URI: /micro-experience/auth/doRegister
+[2026-04-18 04:19:49] [ACTIVITY] [::1] User#5 - Login berhasil | URI: /micro-experience/auth/doLogin
+[2026-04-18 04:20:29] [ACTIVITY] [::1] User#5 - Logout | URI: /micro-experience/auth/logout

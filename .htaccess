@@ -1,0 +1,40 @@
+Options -Indexes
+
+# ── URL Rewriting (Front Controller Pattern) ─────────────────
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /micro-experience/
+
+    # Jangan rewrite request ke file/folder yang benar-benar ada
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Semua request lain diarahkan ke index.php
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
+
+# ── Security: Blokir akses ke file sensitif ───────────────────
+<FilesMatch "\.(sql|log|env|md|json|lock)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# ── Blokir akses ke folder tersembunyi ───────────────────────
+RedirectMatch 403 /\.(git|svn|htpasswd)
+
+# ── PHP Settings ─────────────────────────────────────────────
+<IfModule mod_php.c>
+    php_flag display_errors    Off
+    php_value upload_max_filesize 10M
+    php_value post_max_size      12M
+    php_value max_execution_time 60
+</IfModule>
+
+# ── Cache Control untuk Aset ──────────────────────────────────
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css                  "access plus 1 month"
+    ExpiresByType application/javascript    "access plus 1 month"
+    ExpiresByType image/png                 "access plus 1 year"
+    ExpiresByType image/jpeg                "access plus 1 year"
+</IfModule>
